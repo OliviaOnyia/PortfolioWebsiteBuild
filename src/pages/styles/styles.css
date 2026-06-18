@@ -1,0 +1,35 @@
+header{
+    max-width: 100px;
+    margin: 0 auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center;
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    background-color: rgb(144, 221, 151);
+    border: 1px solid green;
+    border-radius: 6px;
+    padding: 6rem;
+}
+
+
+.title{
+    text-align: center; 
+    position: static;
+    font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    text-transform: uppercase;
+    font-weight: lighter;
+} 
+
+
+.title2{
+    text-align: center;
+    position: static;
+    /* width: 50vw; this is for the length adjustment of the border line*/
+    border-top: 5px solid green;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: oblique;
+} 
+
