@@ -9,12 +9,22 @@ Idea is to create:
  embeded videos
  photo galleries (up to 3 options)
 
-## Goals 
+## Main Goal
+
+## Week 1 Goals 
 
 - build the layout
 - create UI buttons
 - create a photo gallery display
 - create embedded videos 
+
+## Week 2 Goals 
+
+- Created your first web page
+- Added styling with CSS
+- Organised project files into folders
+- Built a dashboard-style interface
+- Created the first visible version of your project
 
 ## Planned Features 
 
