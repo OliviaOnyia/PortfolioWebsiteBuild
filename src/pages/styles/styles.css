@@ -1,3 +1,516 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family: sans-serif;
+}
+.hero-title{
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+/*----------
+    navigation bar
+----------*/
+
+.navbar{
+    position: absolute;
+    top: 0;
+    left:0;
+    
+    width:100%;
+
+    background:rgba(0,0,0,0.25);
+
+    backdrop-filter:blur(2px); 
+
+    z-index:1000;
+
+    transition:all .3s ease;
+}
+
+.navbar:hover{
+    background:rgba(0,0,0,0.5);
+}
+
+.nav-container{
+    display:flex;
+    justify-content:flex-end;
+
+    padding:20px 50px;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+
+    list-style:none;
+}
+
+.navbar ul{
+    display: flex;
+    justify-content: flex-end;
+
+    gap:40px;
+
+    padding:40px;
+
+    padding:20px 50px;
+
+    list-style:none;
+}
+
+.navbar a{
+    position:relative;
+
+    color:white;
+    text-decoration:none;
+
+    font-weight:300;
+    letter-spacing:2px;
+
+    transition:color .3s ease;
+} 
+
+.nav-links a{
+    position:relative;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:300;
+    letter-spacing:2px;
+
+    transition:color .3s ease;
+}
+
+.nav-links a::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:-5px;
+    left:0;
+
+    width:0;
+    height:1px;
+
+    background:#ffffff;
+
+    transition: width .3s ease;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.navbar a:hover{
+    color:#a6a5eb;
+} 
+
+.nav-links a:active{
+    color:#ff7a7a;
+}
+
+/*----------
+    which nav page is active
+----------*/
+
+body.home-page a[href="index.html"],
+body.about-page a[href="about.html"],
+body.technical-page a[href="technical.html"],
+body.threed-page a[href="3d.html"],
+body.composer-page a[href="composer.html"],
+body.contact-page a[href="contact.html"]{
+    color:#7fb8ff;
+}
+
+body.home-page a[href="index.html"]::after,
+body.about-page a[href="about.html"]::after,
+body.technical-page a[href="technical.html"]::after,
+body.threed-page a[href="3d.html"]::after,  
+body.composer-page a[href="composer.html"]::after,
+body.contact-page a[href="contact.html"]::after{
+    width:100%;
+    background:#7fb8ff;
+}
+
+
+/*----------
+    hero banner
+----------*/
+
+.hero{
+    position:relative; 
+    height:70vh;
+    overflow:hidden; 
+    border:none;
+    outline:none;
+
+/* this is a placeholder until images are placed for hero banner*/
+    background:linear-gradient(to right, #1a1a1a, #333);
+}
+
+.slides{
+    width:100%;
+    height:100%;
+    position:relative;
+    border:none;
+    outline:none;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    opacity:0;
+    transition: opacity 1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+img{
+    border:none;
+    outline:none;
+}
+
+/*----------
+    hero text
+----------*/
+
+.hero-overlay{
+    position:absolute;
+    top:50%;
+    left:50%; 
+
+    transform:translate(-50%,-50%);
+    
+    text-align:center;
+    z-index:10;
+}
+
+.hero-overlay h1{
+    font-size:4rem;
+    font-weight:200;
+    letter-spacing:12px;
+}
+
+.divider{
+    width:250px;
+    height:1px;
+
+    background:white;
+
+    margin:20px auto;
+}
+
+.hero-overlay h4{
+    font-size:1rem;
+    font-weight:300;
+    letter-spacing:4px;
+} 
+
+/*----------
+    showcase grid
+----------*/
+
+.showcase-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+
+    gap:40px;
+
+    padding:60px;
+}
+
+.column{
+    text-align:center;
+}
+
+.column h2{
+    margin-bottom:25px;
+
+    font-size:1.2rem;
+    font-weight:300;
+
+    letter-spacing:2px;
+}
+
+/*----------
+    tech + music boxes
+----------*/
+
+.media-box{
+    width:100%;
+    min-height:500px;
+
+    background:#1a1a1a;
+
+    border:1px solid #333;
+}
+
+.media-box img,
+.media-box video{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/*----------
+    3D stacked cards
+----------*/
+
+.card-stack{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.placeholder-card{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:150px;
+
+    border: 1px solid #444; 
+
+    background:#1a1a1a;
+
+    color: white;
+    text-decoration: none;
+
+    font-size:1rem;
+    font-weight:300;
+
+    transition:.3s;
+}
+
+.placeholder-card:hover{
+    background:#292929;
+    transform:translateY(-3px);
+}
+
+/*----------
+    reponsive
+----------*/
+
+@media (max-width:1000px){
+    .showcase-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-overlay h1{
+        font-size:2.5rem;
+    }
+}
+
+/*----------
+    about page
+----------*/
+
+.page-header{
+    padding-top:120px;
+    text-align:center;
+}
+
+.about-title{
+    font-size:1.2rem;
+    font-weight:300;
+    letter-spacing:6px;
+} 
+
+.about-section{
+    display:grid;
+
+    grid-template-columns:350px 1fr;
+
+    gap:50px;
+
+    width:90%;
+    max-width:1400px;
+
+    margin:60px auto;
+}
+
+.about-left{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.headshot{
+    width:100%;
+    height:500px;
+    overflow:hidden;
+}
+
+.headshot img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.quick-info{
+    min-height:150px;
+    padding:20px;
+    background:rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+} 
+
+.quick-info h3{
+    margin-bottom:15px;
+}
+
+.quick-info p{
+    font-size:0.9rem;
+    line-height:1.8;
+    letter-spacing:1px;
+}
+
+.about-right{
+    margin-bottom:20px;
+    font-weight:300;
+    letter-spacing:2px;
+}
+
+.about-right p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/*----------
+discipline links
+----------*/
+
+.discipline-links{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+
+    margin-top:80px 0;
+}
+
+.discipline-links a{
+    color:white;
+    text-decoration:none;
+
+    font-size:1.2rem;
+    font-weight:300;
+
+    letter-spacing:4px;
+    position: relative;
+}
+
+.discipline-links a::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:-5px;
+    left:0;
+
+    width:0;
+    height:1px;
+
+    background:#ffffff;
+
+    transition: .3s;
+}
+
+.discipline-links a:hover{
+    color:#dbccf8;
+}
+
+/*----------
+for responsive versions on phones and tablets
+----------*/
+
+@media(max-width:900px){
+    .about-section{
+        grid-template-column:1fr;
+    }
+    .discipline-links{
+        flex-direction:column;
+        align-items:center;
+        gap:30px;
+    }
+}
+
+/*----------
+    footer
+----------*/
+
+footer{
+
+    background:rgba(0,0,0,0.5);
+
+    backdrop-filter:blur(5px);
+
+    padding:30px;
+
+    margin-top:80px;
+}
+
+.footer-content{
+
+    text-align:center;
+    font-weight:300;
+    letter-spacing:1px;
+}
+
+.footer-content p{
+    margin:10px 0;
+}
+
+/*----------
+    social icons
+----------*/
+
+.social-icons{
+   margin-top:20px;
+   display:flex;
+   justify-content:center;
+   gap:25px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:1.6rem;
+
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    color:#c7b07a;
+
+    transform:translateY(-3px);
+}
+
+
+
+/*
+
 header{
     max-width: 100px;
     margin: 0 auto;
@@ -15,6 +528,24 @@ header{
 }
 
 
+/*header{
+    max-width: 100px;
+    margin: 0 auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    text-align: center;
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    background-color: rgb(144, 221, 151);
+    border: 1px solid green;
+    border-radius: 6px;
+    padding: 6rem;
+}
+*/
+
+/*
 .title{
     text-align: center; 
     position: static;
@@ -22,14 +553,15 @@ header{
     text-transform: uppercase;
     font-weight: lighter;
 } 
+*/
 
-
+/*
 .title2{
     text-align: center;
     position: static;
     /* width: 50vw; this is for the length adjustment of the border line*/
-    border-top: 5px solid green;
+ /*   border-top: 5px solid green;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-style: oblique;
 } 
-
+*/

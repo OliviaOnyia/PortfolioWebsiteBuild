@@ -3,34 +3,166 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Olivia Onyia v1</title>
+  <title>Olivia Onyia</title>
   <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 
-<body>
-    <header> <!--This is where the photo gallery banner header will be-->
+<body class="home-page">
+
+     <nav class="navbar"> <!--This needs to be top right close to the corner or a menu from the top that goes opaque when no mouse hover-->
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="technical.html">Technical Art</a></li>
+            <li><a href="3d.html">3D Art</a></li>
+            <li><a href="composer.html">Composer</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!--Hero Banner-->
+    <header class="hero"> <!--This is where the photo gallery banner header will be-->
+
+        <div class="slides">
+            <img src="images/banner1.jpg" class="slide active" alt="">
+            <img src="images/banner2.jpg" class="slide" alt="">
+            <img src="images/banner3.jpg" class="slide" alt="">
+        </div>
+
+        <div class ="hero-overlay">
+            <h1 class="hero-title">Olivia Onyia</h1>
+            <div class="divider"></div> <!--This is the divider line between the title and the subtitle-->
+            
+            <h4>
+                Technical Artist | 
+                3D Artist | 
+                Composer
+            </h4>
+        </div> 
 
     </header>
 
-    <nav> <!--This needs to be top right close to the corner-->
+    <!--Showcase Area-->
 
-    </nav>
+    <main class="showcase-grid">
 
-    <main>
-        <section class="title"> <!--this is just the title underneath the photo banner-->
-            <h1>Olivia Onyia</h1>
-        </section>
-        <!--there needs to be a border seperator here-->
-        <!-- <div class="ruler">&nbsp;</div> this is for trying to add the divider line between the titles-->
-        <section class="title2"> <!--this goes underneath the -->
-            <h4>Technical Artist | 3D Artist | Composer</h4>
+        <!--Technical Artist Showcase-->
+        <section class="column"> 
+
+            <h2>Technical Artist Showcase</h2>
+
+            <div class="media-box">
+                <!--slideshow or video-->
+                <img src="images/tech-placeholder.jpg" alt="Technical Artist Showcase">
+            </div>
+
+        </section> 
+
+        <!--3D Artist Showcase-->
+        <section class="column"> 
+
+            <h2>3D Artist Showcase</h2>
+
+            <div class="card-stack">
+                
+                <a href="portfolio-piece-1.html" class="placeholder-card">
+                    Environment Art
+                </a>
+                
+                <a href="portfolio-piece-2.html" class="placeholder-card">
+                    Character Art   
+                </a>
+
+                <a href="portfolio-piece-3.html" class="placeholder-card">
+                    Prop Art
+                </a>
+
+            </div>
+
+        </section> 
+
+        <!--Composer Showcase-->
+        <section class="column"> 
+
+            <h2>Composer Showcase</h2>
+
+            <div class="media-box">
+                
+                <video controls>
+                    <source src="audio/composer-showcase.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+            </div>
+
         </section>
 
     </main>
 
+    <script src="slideshow.js"></script>
+   <!-- <main> -->
+   <!--     <section class="title"> <this is just the title underneath the photo banner tab icon -->
+    <!--        <h1>Olivia Onyia</h1>
+        </section>
+           there needs to be a border seperator here-->
+        <!-- <div class="ruler">&nbsp;</div> this is for trying to add the divider line between the titles-->
+    <!--    <section class="title2"> <!this goes underneath the divider -->
+    <!--       <h4>Technical Artist | 3D Artist | Composer</h4> -->
+    <!--    </section> 
+
+        <section>
+            <h3>Technical Artist showcase</h3> this is where the technical artist showcase will be displayed-->
+    <!--    </section> 
+
+        <section>
+            <h3>3D Artist showcase</h3> <this is where the 3D artist showcase will be displayed
+        </section> 
+
+
+
+    </main> -->
+
 
     <footer>
+        <div class="footer-content">
+            <p>Olivia Onyia</p>
 
+            <p>oliviaonyiamusic@gmail.com</p>
+
+            <p>Technical Artist | 3D Artist | Composer</p>
+
+            <div class="social-icons">
+                <a href="https://www.artstation.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put artstaion link profile here-->
+
+                    <i class="fab fa-artstation"></i>
+
+                </a> 
+
+                <a href="https://www.linedin.com/in/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put linkedin link profile here-->
+
+                    <i class="fab fa-linkedin"></i> 
+                </a>
+
+                <a href="https://www.instagram.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put instagram link profile here-->
+
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.youtube.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put youtube link profile here-->
+
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
     </footer>
 
 </body>
