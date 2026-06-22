@@ -631,9 +631,62 @@ project template//project pages
     gap:120px;
 }
 
+/*----------- 
+contact page
+------------*/
+.contact-form-section{
 
+    width:60%;
+    margin: 100px auto;
+    text-align:center;
+}
 
+.contact-form-section h2{
 
+    font-weight:300;
+    letter-spacing:4px;
+    margin-bottom:40px;
+}
+
+.contact-form-section form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form-section input,
+.contact-form-section textarea{
+
+    padding:18px;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.15);
+    color:white;
+    font-size:1rem;
+}
+
+.contact-form-section textarea {
+
+    min-height:200px;
+    resize:vertical;
+}
+
+.contact-form-section button{
+
+    width:180px;
+    margin:auto;
+    padding:15px;
+    border:none;
+    background:rgba(255,255,255,.08);
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form-section button:hover{
+
+    color:#7fb8ff;
+    border:1px solid #7fb8ff; 
+}
 
 /*----------
 discipline links

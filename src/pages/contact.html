@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olivia Onyia</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="contact-page">
+
+     <nav class="navbar"> <!--This needs to be top right close to the corner or a menu from the top that goes opaque when no mouse hover-->
+        <ul>
+            <li><a href="index.html" class="nav-home">Home</a></li>
+            <li><a href="about.html" class="nav-about">About</a></li>
+            <li><a href="technical.html" class="nav-technical">Technical Art</a></li>
+            <li><a href="3d.html" class="nav-artist">3D Art</a></li>
+            <li><a href="composer.html" class="nav-composer">Composer</a></li>
+            <li><a href="contact.html" class="nav-contact">Contact</a></li>
+        </ul>
+    </nav> 
+
+    <header class="contact-header">
+        CONTACT
+        Let's create something togehter
+    </header>
+
+    <section class="contact-details">
+       Email       Services
+    </section>
+
+    <section class="contact-details">
+       <div class="contact-card">
+            <h2>EMAIL</h2>
+            <p>oliviaonyiamusic@gmail.com</p>
+       </div>
+
+       <div class="contact-card">
+            <h2>SERVICES</h2>
+            <p>
+                Technical Art<br>
+                Environment Art<br>
+                Composition<br>
+            </p>
+       </div>
+    </section>
+<!--this is suppose to directly go to my email inbox, make sure it can not be hacked or needs security features-->
+    <section class="contact-form-selection"> 
+        <h2>GET IN TOUCH</h2>
+
+        <form action="https://formsubmit.co/oliviaonyiamusic@gmail.com"
+                method="POST">
+            <input type="hidden"
+                    name="_subject"
+                    value="New Portfolio Contact"> 
+            <input type="hidden"
+                    name="_captcha"
+                    value="false">
+            <!--name-->
+            <input type="text"
+                    name="name"
+                    palceholder="Name"
+                    required>
+            <!--email--> 
+            <input type="email"
+                    name="email"
+                    placeholder="Email"
+                    required> 
+            <!--subject-->
+            <input type="text"
+                    name="subject"
+                    placeholder="Subject">
+            <!--message-->
+            <textarea name="message"
+                        placeholder="Message"
+                        required> </textarea>
+            <button type="submit">
+                SEND
+            </button>
+            </form>
+    </section>
+
+
+
+     <footer>
+        <div class="footer-content">
+            <p>Olivia Onyia</p>
+
+            <p>oliviaonyiamusic@gmail.com</p>
+
+            <p>Technical Artist | 3D Artist | Composer</p>
+
+            <div class="social-icons">
+                <a href="https://www.artstation.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put artstaion link profile here-->
+
+                    <i class="fab fa-artstation"></i>
+
+                </a> 
+
+                <a href="https://www.linedin.com/in/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put linkedin link profile here-->
+
+                    <i class="fab fa-linkedin"></i> 
+                </a>
+
+                <a href="https://www.instagram.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put instagram link profile here-->
+
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.youtube.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put youtube link profile here-->
+
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
