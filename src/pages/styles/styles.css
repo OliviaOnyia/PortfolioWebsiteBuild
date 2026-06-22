@@ -129,21 +129,21 @@ body{
     which nav page is active
 ----------*/
 
-body.home-page a[href="index.html"],
-body.about-page a[href="about.html"],
-body.technical-page a[href="technical.html"],
-body.threed-page a[href="3d.html"],
-body.composer-page a[href="composer.html"],
-body.contact-page a[href="contact.html"]{
+body.home-page .nav-home,
+body.about-page .nav-about,
+body.technical-page .nav-technical,
+body.artist-page .nav-artist,
+body.composer-page .nav-composer,
+body.contact-page .nav-contact{
     color:#7fb8ff;
 }
 
-body.home-page a[href="index.html"]::after,
-body.about-page a[href="about.html"]::after,
-body.technical-page a[href="technical.html"]::after,
-body.threed-page a[href="3d.html"]::after,  
-body.composer-page a[href="composer.html"]::after,
-body.contact-page a[href="contact.html"]::after{
+body.home-page .nav-home::after,
+body.about-page .nav-about::after,
+body.technical-page .nav-technical::after,
+body.artist-page .nav-artist::after,  
+body.composer-page .nav-composer::after,
+body.contact-page .nav-contact::after{
     width:100%;
     background:#7fb8ff;
 }
@@ -399,6 +399,242 @@ img{
     margin-bottom:20px;
 }
 
+/*--------
+Technical art project home page
+-------*/
+
+.technical-header{
+    text-align: center;
+    padding-top: 120px;
+}
+
+.technical-title{
+    font-size: 2rem;
+
+    font-weight:300;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 40px;
+}
+
+.technical-banner{
+
+    width:80%;
+    
+    height:150px; 
+
+    margin: auto;
+
+    background:#1a1a1a; 
+
+    border: 1px solid rgba(255,255,255,.1)
+}
+
+.technical-grid{
+     display:grid;
+
+     grid-template-columns:repeat(3,1fr);
+
+     gap:40px;
+
+    /* align-items:start; */
+     
+     width:90%;
+
+     margin: 80px auto; 
+}
+
+.tech-column{
+
+   /* display: flex;
+
+    flex-direction: column;
+
+    gap:25px; */
+    text-align: center;
+
+    font-size:1.1rem;
+
+    font-weight:300;
+
+    letter-spacing:2px;
+
+    line-height:1.5;
+
+    overflow-wrap:break-word; 
+}
+
+.tech-column h2{
+    text-align: center;
+
+    font-size:1.1rem;
+    font-weight:300;
+
+    line-height:1.5;
+
+    min-height:80px; /* adjust this*/
+}
+
+
+.project-card{
+
+    display: block;
+    
+    height: 220px;
+
+    overflow: hidden;
+
+    background: #1a1a1a; 
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    transition: .3s ease;
+}
+
+.project-card img{
+
+    width: 100%;
+
+    height:100%;
+
+    object-fit: cover;
+
+    transition: .3s ease; 
+}
+
+.project-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#c7b07a;
+}
+
+.project-card:hover img{
+
+    transform:scale(1.05);
+}
+
+.project-card:active{
+
+    transform:scale(.98);
+}
+
+@media(max-width:1000px){
+
+    .technical-grid{
+        grid-template-columns: 1fr;
+    }
+} 
+
+/*----------
+project template//project pages
+----------*/
+.project-header{
+
+    padding-top:140px;
+    text-align:center;
+    width:90%;
+    margin:auto; 
+} 
+
+.project-title{
+    font-size:2rem;
+    font-weight:300;
+    letter-spacing:6px;
+    margin-bottom:40px;
+}
+
+/* summary box*/
+.project-summary{
+    /* adjust width and height*/
+    width:70%; 
+    min-height:120px;
+    margin:auto;
+    padding:30px;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.1); 
+} 
+
+/* gallery layout*/
+
+.gallery-section{
+
+    width:90%;
+    margin:80px auto;
+    display:grid;
+    /* adjust the left side with 250-400px*/
+    grid-template-columns:300px 1fr;
+    gap:40px;
+}
+
+.thumbnail-grid{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+
+.display-window{
+    /* adjust height and width*/
+    min-height:500px; 
+    width: 50%;
+    background:#1a1a1a;
+    border:1px solid rgba(255,255,255,.1);
+}
+/* post mortem */
+
+.postmortem{
+
+    width:90%;
+    margin: 80px auto;
+    padding:40px; 
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.1);
+} 
+
+.postmortem-content{
+
+    max-width:1200px;
+    line-height:1.8;
+    margin:auto;
+}
+/* objectives and stats*/
+
+.project-info{
+    
+    width:90%;
+    margin:80px auto;
+    display:grid; 
+    /* adjust width ratio 60% 40% or 40% 60%*/
+    grid-template-columns: 1fr 1fr;
+    gap:50px;
+}
+
+/* boxes*/
+
+.objectives,
+.statistics{
+    padding:40px;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+/* navigation*/
+
+.project-navigation{
+    
+    width:90%;
+    margin:100px auto;
+    
+    display:flex;
+    justify-content:center;
+    gap:120px;
+}
+
+
+
+
+
 /*----------
 discipline links
 ----------*/
@@ -448,7 +684,7 @@ for responsive versions on phones and tablets
 
 @media(max-width:900px){
     .about-section{
-        grid-template-column:1fr;
+        grid-template-columns:1fr;
     }
     .discipline-links{
         flex-direction:column;
