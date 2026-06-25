@@ -14,13 +14,6 @@ body{
 }
 
 
-
-
-
-
-
-
-
 /*----------
     navigation bar
 ----------*/
@@ -38,7 +31,8 @@ body{
 
     z-index:1000;
 
-    transition:all .3s ease;
+    transition:all .3s ease; 
+
 }
 
 .navbar:hover{
@@ -468,12 +462,13 @@ Technical art project home page
 .tech-column h2{
     text-align: center;
 
-    font-size:1.1rem;
+    font-size:1rem;
     font-weight:300;
 
     line-height:1.5;
+    text-transform:uppercase;
 
-    min-height:80px; /* adjust this*/
+    min-height:40px; /* adjust this*/
 }
 
 
@@ -631,14 +626,64 @@ project template//project pages
     gap:120px;
 }
 
+/*----------
+3D-artist page
+----------*/
+.artist-header{ 
+    text-align:center;
+    padding-top:100px;
+}
+
+.artist-title{
+    font-size:2rem;
+    font-weight:300;
+    letter-spacing: 6px;
+    margin-bottom: 40px;
+}
+
+
+
+
 /*----------- 
 contact page
-------------*/
+------------*/ 
+.contact-header {
+    text-align: center;
+    padding-top: 100px;
+    margin-bottom:60px;
+
+    font-size:3rem;
+
+}
+
+.contact-details{
+    text-align:center;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+    padding:60px; 
+}
+
+.contact-card h2{
+    letter-spacing: 3px;
+    padding-bottom: 20px;
+}
+
+.contact-card p{
+    font-weight: 100;
+    letter-spacing:2px;
+}
+
+
+/*
+
 .contact-form-section{
 
+    text-align: center; 
     width:60%;
     margin: 100px auto;
-    text-align:center;
 }
 
 .contact-form-section h2{
@@ -646,6 +691,7 @@ contact page
     font-weight:300;
     letter-spacing:4px;
     margin-bottom:40px;
+
 }
 
 .contact-form-section form{
@@ -681,12 +727,13 @@ contact page
     cursor:pointer;
     transition:.3s;
 }
-
+*/
 .contact-form-section button:hover{
 
     color:#7fb8ff;
     border:1px solid #7fb8ff; 
 }
+
 
 /*----------
 discipline links

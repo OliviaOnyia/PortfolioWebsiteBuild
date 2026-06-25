@@ -24,10 +24,19 @@ Idea is to create:
 - Added styling with CSS
 - Organised project files into folders
 - Built a dashboard-style interface
-- Created the first visible version of your project
+- Created the first visible version of your project 
+
+## Week 3 Goals 
+- add .js script for the previous and next pages
+- finish off 3d art page
+- add filler images
+- add mobile version interactivity
+
 
 ## Planned Features 
 
 - buttons
 - widgets 
+- contact form
+
 
