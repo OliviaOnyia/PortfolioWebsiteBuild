@@ -525,6 +525,7 @@ Technical art project home page
 /*----------
 project template//project pages
 ----------*/
+
 .project-header{
 
     padding-top:140px;
@@ -555,27 +556,61 @@ project template//project pages
 
 .gallery-section{
 
-    width:90%;
+    width:min(90%, 1400px);
     margin:80px auto;
     display:grid;
     /* adjust the left side with 250-400px*/
     grid-template-columns:300px 1fr;
     gap:40px;
-}
+    align-items: start;
+} 
+
 
 .thumbnail-grid{
     display:grid;
     grid-template-columns: repeat(3,1fr);
-    gap:10px;
+    gap:10px; 
+
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.3s ease;
+}
+
+.thumb:hover{
+    transform: scale(1.03);
 }
 
 .display-window{
     /* adjust height and width*/
     min-height:500px; 
-    width: 50%;
+    width: 100%;
     background:#1a1a1a;
     border:1px solid rgba(255,255,255,.1);
+    border-radius: 4px; 
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 }
+
+@media(max-width:900px){
+    .gallery-section{
+        grid-template-columns: 1fr;
+        justify-content: center;
+        align-content: center;
+    }
+    .display-window{
+        order:1;
+    }
+    .thumbnail-grid{
+        order:2;
+    }
+}
+
+
 /* post mortem */
 
 .postmortem{
@@ -624,6 +659,24 @@ project template//project pages
     display:flex;
     justify-content:center;
     gap:120px;
+} 
+
+#previous-project,
+#next-project {
+    color: dodgerblue; 
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#previous-project:hover,
+#next-project:hover {
+    color: mediumpurple;
+   
+}
+
+#previous-project:active,
+#next-project:active {
+    color: gold;
 }
 
 /*----------
