@@ -702,8 +702,8 @@ contact page
 ------------*/ 
 .contact-header {
     text-align: center;
-    padding-top: 100px;
-    margin-bottom:60px;
+    padding-top: 200px;
+    margin-bottom:100px;
 
     font-size:3rem;
 
@@ -729,6 +729,10 @@ contact page
     letter-spacing:2px;
 }
 
+.contact-form-selection {
+    text-align: center; 
+    padding-top: 50px;
+}
 
 /*
 

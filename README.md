@@ -30,7 +30,10 @@ Idea is to create:
 - add .js script for the previous and next pages
 - finish off 3d art page
 - add filler images
-- add mobile version interactivity
+- add mobile version interactivity 
+
+## Week 4 Goals 
+- create react components (images, project grouping and page prev and next)
 
 
 ## Planned Features 
