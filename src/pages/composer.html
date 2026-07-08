@@ -1,0 +1,348 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olivia Onyia</title>
+  <link rel="stylesheet" href="/src/pages/styles/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body class="composer-page" >
+
+     <nav class="navbar"> <!--This needs to be top right close to the corner or a menu from the top that goes opaque when no mouse hover-->
+        <ul>
+            <li><a href="../index.html" class="nav-home">Home</a></li>
+            <li><a href="../about.html" class="nav-about">About</a></li>
+            <li><a href="../technical.html" class="nav-technical">Technical Art</a></li>
+            <li><a href="../3d.html" class="nav-artist">3D Art</a></li>
+            <li><a href="../composer.html" class="nav-composer">Composer</a></li>
+            <li><a href="../contact.html" class="nav-contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="composer-header">
+
+    <h1>COMPOSER</h1>
+
+    <p>
+
+        Creating music for worlds waiting to be explored.
+
+    </p>
+
+</header>
+
+<!--Feature Track-->
+    <section class="featured-track">
+
+    <!-- Album Artwork -->
+
+    <div class="album-art">
+
+        <img
+        id="album-art"
+        src="../images/composer/default.jpg"
+        alt="Album Artwork">
+
+    </div>
+
+
+    <!-- Player -->
+
+
+    <div class="track-player">
+
+        <h2 id="track-title">
+
+            FEATURED TRACK
+
+        </h2>
+
+        <p id="track-description">
+
+            Select a piece from the playlist.
+
+        </p>
+
+
+        <!-- Hidden audio element -->
+
+        <audio id="audio-player"></audio>
+
+
+        <!-- Controls -->
+
+        <div class="player-controls">
+
+            <button id="previous-track">
+
+                <i class="fa-solid fa-backward-step"></i>
+
+            </button>
+
+
+            <button id="play-button">
+
+                <i class="fa-solid fa-play"></i>
+
+            </button>
+
+
+            <button id="pause-button">
+
+                <i class="fa-solid fa-pause"></i>
+
+            </button>
+
+
+            <button id="next-track">
+
+                <i class="fa-solid fa-forward-step"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- Progress Bar -->
+
+        <div class="progress-container">
+
+            <div id="progress-bar">
+
+                <div id="progress"></div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Time -->
+
+        <div class="time-display">
+
+            <span id="current-time">
+
+                0:00
+
+            </span>
+
+            <span id="duration">
+
+                0:00
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!--game Music PLaylist-->
+    <section class="music-category">
+
+        <h2>GAME MUSIC</h2>
+
+        <div class="playlist">
+
+            <button class="track"
+
+                data-title="Forgotten Forest"
+
+                data-audio="../audio/forest.mp3"
+
+                data-image="../images/composer/forest.jpg"
+
+                data-description="Fantasy exploration music">
+
+                Forgotten Forest
+
+            </button>
+
+            <button class="track"
+
+                data-title="Temple of Echoes"
+
+                data-audio="../audio/temple.mp3"
+
+                data-image="../images/composer/temple.jpg"
+
+                data-description="Ancient ruins">
+
+                Temple of Echoes
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!--Cinematic Music PLaylist-->
+    <section class="music-category">
+
+        <h2>CINEMATIC MUSIC</h2>
+
+        <div class="playlist">
+
+            <button class="track"
+
+                data-title="The Heist"
+
+                data-audio="../audio/heist.mp3"
+
+                data-image="../images/composer/heist.jpg"
+
+                data-description="Action-packed soundtrack">
+
+                The Heist
+
+            </button>
+
+            <button class="track"
+
+                data-title="Crypt Keeper"
+
+                data-audio="../audio/crypt.mp3"
+
+                data-image="../images/composer/crypt.jpg"
+
+                data-description="Dark and mysterious atmosphere">
+
+                Crypt Keeper
+
+            </button>
+
+        </div>
+
+    </section>
+
+     <!--Ambient Music PLaylist-->
+    <section class="music-category">
+
+        <h2>AMBIENT MUSIC</h2>
+
+        <div class="playlist">
+
+            <button class="track"
+
+                data-title="Focus"
+
+                data-audio="../audio/focus.mp3"
+
+                data-image="../images/composer/focus.jpg"
+
+                data-description="Smooth and relaxing background music">
+
+                Focus
+
+            </button>
+
+            <button class="track"
+
+                data-title="Waves"
+
+                data-audio="../audio/waves.mp3"
+
+                data-image="../images/composer/waves.jpg"
+
+                data-description="calming ocean sounds and gentle waves">
+
+                Waves
+
+            </button>
+
+        </div>
+
+    </section>
+
+<!--About Music section-->
+
+    <section class="composer-about">
+
+       <h2>ABOUT MY MUSIC</h2>
+
+            <p>
+                I create music for games, films, and other media. 
+                My compositions range from epic orchestral scores to ambient soundscapes, 
+                tailored to enhance the storytelling experience.
+                 I enjoy collaborating with developers and directors to bring their 
+                 visions to life through music.
+            </p>
+
+        
+    </section>
+
+<!--Software Section-->
+    <section class="composer-software">
+
+        <h2>Tools</h2>
+        <div class="software-grid">
+            <div> Cubase</div>
+            <div> Kontakt</div>
+            <div> Spitfire Audio</div>
+            <div> Ableton Live</div>
+        </div> 
+
+        <h2>Libraries</h2>
+        <div class="software-grid">
+            <div> BBC Orchestra: Core</div>
+            <div> Native Instruments: Komplete</div>
+            <div> Misterioso Strings</div>
+            <div> KeepForest</div>
+            <div>Omen</div>
+            <div>Dark Era Library</div>
+            <div>Spitfire Audio: Albion One & Solstice, Symphonic Motions </div>
+            <div>8dio: Insolidus Choir</div>
+        </div>
+
+    </section>
+
+<!--javescript calling-->
+    <script src="../pages/js/playlist.js"></script>
+
+<footer>
+        <div class="footer-content">
+            <p>Olivia Onyia</p>
+
+            <p>oliviaonyiamusic@gmail.com</p>
+
+            <p>Technical Artist | 3D Artist | Composer</p>
+
+            <div class="social-icons">
+                <a href="https://www.artstation.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put artstaion link profile here-->
+
+                    <i class="fab fa-artstation"></i>
+
+                </a> 
+
+                <a href="https://www.linedin.com/in/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put linkedin link profile here-->
+
+                    <i class="fab fa-linkedin"></i> 
+                </a>
+
+                <a href="https://www.instagram.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put instagram link profile here-->
+
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.youtube.com/yourprofile"
+                    target="_blank"> 
+                    <!--dont forget to put youtube link profile here-->
+
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>

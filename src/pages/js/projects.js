@@ -13,7 +13,23 @@ const projects = {
     fullProjects: [ 
         "FullProjects.html",
         "FullProjects2.html"
+    ],
+
+    //3D art projects
+      environment: [
+        "EnvironmentPiece.html"
+
+    ],
+
+    modularKits:[
+        "ModularKit.html"
+    ],
+
+    conceptArt:[ 
+        "ConceptArt.html"
     ]
+
+
 };
 
 //---------
@@ -71,12 +87,5 @@ else {
     nextButton.style.pointerEvents = "none";
 }
 
-
-// 3D ART PROJECTS
-const artistProjects = [
-    "forest_scene.html",
-    "castle_ruins.html",
-    "creature_sculpt.html"
-];
 
 
