@@ -1240,26 +1240,33 @@ footer{
 
 .footer-content{
 
+    width:100%;
     font-weight:300;
     letter-spacing:1px; 
 
-    position:absolute;
-    bottom:0; 
+    /* position:absolute; */
+    /* bottom:0;  */
 
-    display: grid;
+    display: flex;
+    flex-direction: column;
 
-    place-items: center; 
+    /* place-items: center;  */
 
+    align-items:center;
+    justify-content:center;
     text-align: center;
 
+    padding: 20px 0;
+
+    margin-top: auto;
 
 }
 
 
-/* .footer-content p{
+ .footer-content p{
     margin:10px 0;
    
-} */
+} 
 
 /*----------
     social icons

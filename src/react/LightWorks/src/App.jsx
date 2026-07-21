@@ -1,8 +1,7 @@
 import { useState } from 'react'
-// import reactLogo from './assets/react.svg'
-// import viteLogo from './assets/vite.svg'
-// import heroImg from './assets/hero.png'
 
+
+import Navbar from './components/Navbar'
 import Home from './components/Home'
 import Header from './components/Header'
 import Footer from './components/Footer'
@@ -15,14 +14,15 @@ function App() {
 
   return (
     <>
+
+     <Navbar />
       <Header />
 
       <Home />
       {/* // main stuff goes here */}
 
-      {/* <NavBar /> */}
-
-      <Footer />
+  
+      <Footer /> 
 
       {/* <section id="center">
         <div className="hero">
@@ -131,7 +131,7 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section> */}
     </>
-  )
+  );
 }
 
-export default App
+export default App;
