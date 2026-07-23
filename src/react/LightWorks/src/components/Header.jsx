@@ -52,3 +52,35 @@ function Header() {
 }
 
 export default Header;
+
+// [
+//   {src: './myimage.png'},
+//   {src: './myimage2.png'}
+// ]
+
+
+// function NewHeader(props) {
+//   return (
+//     <header className="hero">
+//       <div className="slides">
+//         {
+//           props.map((index, props) => {
+//             return (
+//               <img src={props.src} className="slide active" alt={`Banner ${index}`} />
+       
+//             )
+//           })
+//         }</div>
+
+//       <div className="hero-overlay">
+//         <h1 className="hero-title">Olivia Onyia</h1>
+//         <div className="divider"></div>
+//         <h4>
+//           Technical Artist | 3D Artist | Composer
+//         </h4>
+//       </div>
+//     </header>
+//   );
+// }
+
+// export default Header;
