@@ -21,7 +21,18 @@ function App() {
      <Navbar />
       <Header />
 
-      <Home />
+      <main>
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <Home/>
+            }
+          />
+          </Routes>
+      </main>
+
+      {/* <Home /> */}
       {/* rest of the website pages goes here */}
 
   
