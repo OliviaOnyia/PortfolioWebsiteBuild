@@ -3,7 +3,10 @@ import React from 'react'
 
 
 
-function Home () {
+function Home ({
+    //add the props here??
+    //the header is in Header.jsx for the home.jsx
+}) {
     return (
         <>
              {/* Showcase Area */}
