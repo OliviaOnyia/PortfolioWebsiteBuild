@@ -17,7 +17,7 @@ const projects = {
 
     //3D art projects
       environment: [
-        "EnvironmentPiece.html"
+        "UndergroundForgottenAltar.html"
 
     ],
 
