@@ -171,7 +171,8 @@ body.contact-page .nav-contact::after{
     width:100%;
     height:100%;
 
-    object-fit:cover;
+    /* object-fit:cover; */
+    object-fit:contain;
 
     opacity:0;
     transition: opacity 1s ease;
@@ -621,11 +622,20 @@ project template//project pages
     transition: transform 0.3s ease;
 }
 
+.thumb{
+    width:100%;
+    aspect-ratio:1;
+    object-fit:cover;
+    cursor:pointer;
+    border-radius:6px;
+    transition:.3s;
+}
+
 .thumb:hover{
     transform: scale(1.03);
 }
 
-.display-window{
+.display-window {
     /* adjust height and width*/
     min-height:500px; 
     width: 100%;
@@ -636,6 +646,12 @@ project template//project pages
     justify-content: center;
     align-items: center;
     overflow: hidden;
+}
+
+#main-image{
+    width:100%;
+    height:100%;
+    object-fit:contain;
 }
 
 @media(max-width:900px){
