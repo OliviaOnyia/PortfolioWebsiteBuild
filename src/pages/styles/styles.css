@@ -171,8 +171,8 @@ body.contact-page .nav-contact::after{
     width:100%;
     height:100%;
 
-    /* object-fit:cover; */
-    object-fit:contain;
+    object-fit:cover;
+    /* object-fit:contain; */
 
     opacity:0;
     transition: opacity 1s ease;
