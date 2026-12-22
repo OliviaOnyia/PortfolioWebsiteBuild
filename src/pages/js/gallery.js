@@ -34,7 +34,7 @@ currentGallery.forEach((item, index) => {
        if(index === 0){
 
         mainImage.src = item.full;
-        mainImage.slt = item.title;
+        mainImage.alt = item.title;
 
     }
 
